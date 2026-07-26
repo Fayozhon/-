@@ -1,5 +1,5 @@
-// Countdown Timer for 27.06.2025 (Month is 0-indexed, so 5 is June)
-const countdownDate = new Date(2025, 5, 27).getTime();
+// Countdown Timer for 27.06.2027 (Month is 0-indexed, so 5 is June)
+const countdownDate = new Date(2027, 5, 27).getTime();
 
 const x = setInterval(function() {
     const now = new Date().getTime();
