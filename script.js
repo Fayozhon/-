@@ -1,5 +1,5 @@
-// Countdown Timer for 27.06.2025
-const countdownDate = new Date("2025-06-27T00:00:00").getTime();
+// Countdown Timer for 27.06.2025 (Month is 0-indexed, so 5 is June)
+const countdownDate = new Date(2025, 5, 27).getTime();
 
 const x = setInterval(function() {
     const now = new Date().getTime();
@@ -68,8 +68,14 @@ const btnNo = document.getElementById('btnNo');
 const gameResult = document.getElementById('gameResult');
 
 function moveButton(btn) {
-    const x = Math.random() * (window.innerWidth - btn.clientWidth - 50) - (window.innerWidth / 2) + (btn.clientWidth / 2) + 25;
-    const y = Math.random() * 200 - 100;
+    // Make it jump wildly across the screen
+    const maxX = window.innerWidth - btn.clientWidth - 20;
+    const maxY = window.innerHeight - btn.clientHeight - 20;
+    
+    // Calculate random position relative to current position
+    const x = (Math.random() * maxX) - (maxX / 2);
+    const y = (Math.random() * 300) - 150; // Jump up or down by 150px
+    
     btn.style.transform = `translate(${x}px, ${y}px)`;
 }
 
