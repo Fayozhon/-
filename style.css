@@ -429,12 +429,26 @@ h1, h2, h3 {
 @media (max-width: 768px) {
     .hero h1 { font-size: 2.8rem; }
     .hero-content { padding: 2rem; }
+    .timer-section { padding: 4rem 1rem; }
     .timer-section h2 { font-size: 2rem; }
-    .time-box { min-width: 90px; padding: 1rem; }
-    .time-box span:first-child { font-size: 2rem; }
+    .time-box { min-width: 80px; padding: 1rem 0.5rem; }
+    .time-box span:first-child { font-size: 1.8rem; }
+    
+    .gallery-section { padding: 4rem 1rem; }
+    .special-memory { padding: 4rem 1rem; }
+    
+    .interactive-game { 
+        padding: 2rem 1rem; 
+        margin: 2rem 1rem; 
+    }
+    .interactive-game h2 { font-size: 1.6rem; }
+    .btn { padding: 0.8rem 2rem; font-size: 1rem; }
+    .btn-yes { left: calc(50% - 60px); }
+    
     .love-text { font-size: 2.2rem; }
     .special-word { font-size: 1.5rem !important; }
-    .w2 { left: 50%; }
-    .w3 { left: 10%; top: 40%; }
-    .w4 { left: 5%; }
+    .w1 { left: 5%; top: 10%; }
+    .w2 { left: 50%; top: 30%; }
+    .w3 { left: 5%; top: 55%; }
+    .w4 { left: 40%; top: 80%; }
 }
